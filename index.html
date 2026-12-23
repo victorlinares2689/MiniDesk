@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiniDesk | Gestión de incidencias</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <h1>MiniDesk</h1>
+        <p>Gestión de incidencias de soporte IT</p>
+    </header>
+    <main>
+        <!--Formulario para crear un ticket-->
+        <section class="panel">
+            <h2>Nuevo ticket</h2>
+            <form id="form-ticket">
+                <label for="titulo">Título</label>
+                <input type="text" id="titulo" required placeholder="Ej: No funciona la impresora">
+                
+                <label for="descripcion">Descripción</label>
+                <textarea id="descripcion" rows="3" required></textarea>
+
+                <label for="usuario">Usuario</label>
+                <input type="text" id="usuario" required placeholder="Nombre de quien reporta">
+
+                <label for="categoria">Categoría</label>
+                <select id="categoria">
+                    <option>Hardware</option>
+                    <option>Software</option>
+                    <option>Red</option>
+                    <option>Cuentas y accesos</option>
+                </select>
+
+                <label for="prioridad">Prioridad</label>
+                <select id="prioridad">
+                    <option>Baja</option>
+                    <option selected>Media</option>
+                    <option>Alta</option>
+                    <option>Crítica</option>
+                </select>
+
+                <button type="submit">Crear ticket</button>
+            </form>
+        </section>
+        
+        <!-- Lista de tickets -->
+        <section class="panel">
+            <h2>Tickets</h2>
+            <p id="mensaje-vacio">Todavía no hay tickets.</p>
+            <ul id="lista-tickets"></ul>
+         </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
