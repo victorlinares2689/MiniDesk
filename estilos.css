@@ -1,0 +1,145 @@
+/* ===== 1. Variables: los colores del proyecto en un solo sitio ===== */
+:root {
+    --color-principal: #2563eb; 
+    --color-fondo: #f1f5f9; 
+    --color-panel: #ffffff;
+    --color-texto: #1e293b;
+    --color-borde: #cbd5e1;
+}
+
+/* ===== 2. AJUSTES GENERALES ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, Arial, sans-serif;
+    background-color: var(--color-fondo);
+}
+
+/* ===== 3. CABECERA ===== */
+header {
+    background-color: var(--color-principal);
+    color: white;
+    padding: 24px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header p  {
+    margin: 4px 0 0;
+    opacity: 0.9;
+}
+
+/* ===== 4. DISTRIBUCION: formulario a la izquierda, lista a la derecha ===== */
+main {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 24px;
+    max-width: 1100px;
+    margin: 24px auto;
+    padding: 0 16px;
+}
+
+/* ===== 5. PANELES (las dos secciones =====*/
+.panel {
+    background-color: var(--color-panel);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.panel h2 {
+    margin-top: 0;
+}
+
+/* ===== 6. FORMULARIO ===== */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+label {
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+input,
+textarea,
+select {
+    padding: 10px;
+    border: 1px solid var(--color-borde);
+    border-radius: 8px;
+    font: inherit;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: 2px solid var(--color-principal);
+    border-color: var(--color-principal);
+}
+
+button {
+    margin-top: 16px;
+    padding: 12px;
+    background-color: var(--color-principal);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+/* ===== 7. LISTA DE TICKETS ===== */
+#mensaje-vacio {
+    color: #64748b;
+    font-style: italic;
+}
+
+#lista-tickets {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* ===== 8.MÓVIL: una sola columna en pantallas pequeñas ===== */
+@media (max-width: 768px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===== 9. PIE DE PÁGINA CON EL LOGO =====*/
+footer {
+    text-align: center;
+    padding: 24px;
+}
+
+footer a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #64748b;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+footer a:hover {
+    color: var(--color-principal);
+}
+
+.logo-autor {
+    height: 28px;
+    width: auto;
+}
