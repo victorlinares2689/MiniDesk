@@ -4,6 +4,8 @@ Mini sistema de **gestión de incidencias de soporte IT** hecho con **HTML, CSS 
 
 🔗 **Demo:** https://victorlinares2689.github.io/minidesk/
 
+☁️ **También en Cloudflare:** https://minidesk.victor-linares2689.workers.dev
+
 > 🚧 Proyecto en desarrollo. Lo estoy construyendo paso a paso para aprender a fondo los fundamentos del desarrollo web.
 
 ## ✨ Funcionalidades
@@ -21,6 +23,7 @@ Mini sistema de **gestión de incidencias de soporte IT** hecho con **HTML, CSS 
 - **HTML5** semántico y formularios accesibles (`label` + `id`)
 - **CSS3**: variables, Grid, Flexbox y media queries
 - **JavaScript** (próximamente): DOM, eventos y localStorage
+- **Despliegue:** GitHub Pages y Cloudflare Workers (despliegue automático con cada push)
 
 ## 📁 Estructura
 
