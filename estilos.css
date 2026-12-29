@@ -120,6 +120,11 @@ button:hover {
     border-radius: 8px;
 }
 
+#lista-tickets button {
+    margin: 0 0 0 12px;
+    padding: 6px 10px;
+}
+
 /* ===== 8.MÓVIL: una sola columna en pantallas pequeñas ===== */
 @media (max-width: 768px) {
     main {
