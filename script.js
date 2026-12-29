@@ -32,10 +32,33 @@ formulario.addEventListener("submit", function(evento) {
     formulario.reset();
 });
 
+// Texto que se ve de cada ticket
+function textoTicket(ticket) {
+    return ticket.titulo + " - " + ticket.estado + " - " + ticket.fechaCreacion;
+}
+
 // Mostrar un ticket en la lista
 function pintarTicket(ticket) {
     const elemento = document.createElement("li");
-    elemento.textContent = ticket.titulo + " - " + ticket.estado + " - " + ticket.fechaCreacion;
+    const texto = document.createElement("span");
+    texto.textContent = textoTicket(ticket);
+    elemento.appendChild(texto);
+
+    // Botón para cambiar el estado
+    const boton = document.createElement("button");
+    boton.textContent = "Cambiar estado";
+    boton.addEventListener("click", function () {
+        if (ticket.estado === "Abierto") {
+            ticket.estado = "En curso";
+        } else if (ticket.estado === "En curso") {
+            ticket.estado = "Resuelto";
+        } else {
+            ticket.estado = "Abierto";
+        }
+        localStorage.setItem("tickets", JSON.stringify(tickets));
+        texto.textContent = textoTicket(ticket);
+    });
+    elemento.appendChild(boton);
     document.querySelector("#lista-tickets").appendChild(elemento);
     document.querySelector("#mensaje-vacio").hidden = true;
 }
